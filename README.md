@@ -1,379 +1,467 @@
-# 🌐 GitHub Profile README
+# 👋 Hi, I'm a Software Engineer | Agentic AI Engineer
 
-\<!-- ===================================================== -->
+> **Building intelligent AI agents, MCP integrations, RAG systems, automation workflows, and scalable software applications.**
 
-\<!-- ANIMATED HEADER -->
+I am a Software Engineer focused on developing practical AI-powered applications, agentic systems, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP) integrations, AI automation, and scalable backend solutions.
 
-\<!-- ===================================================== -->
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Software%20Engineer%20%7C%20Agentic%20AI%20Engineer&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20AI%20Systems%20%7C%20Agents%20%7C%20MCP%20%7C%20RAG&descSize=17&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:2563EB,100:06B6D4\&height=220\&section=header\&text=Software%20Engineer%20%7C%20Agentic%20AI%20Engineer\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Building%20Intelligent%20AI%20Systems%20%7C%20Agents%20%7C%20MCP%20%7C%20RAG\&descSize=17\&descAlignY=60)" width="100%" />
-
-\</div>
-
-\<div align="center">
-
-### 🤖 Software Engineer | Agentic AI Engineer
-
-**Agentic AI • Multi-Agent Systems • MCP • RAG • AI Automation • Software Engineering**
-
-\</div>
+My engineering journey combines software development, LLM engineering, agent orchestration, MCP, full-stack development, database engineering, and automation to build intelligent applications that interact with tools, APIs, data and real-world systems.
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 Engineering Focus
 
-I am a Software Engineer focused on building intelligent AI-powered applications, agentic systems, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP) integrations, AI automation workflows, and scalable software applications.
-
-My engineering journey focuses on combining software engineering fundamentals with modern AI technologies to develop practical solutions that interact with tools, APIs, databases, knowledge systems and external services.
-
-- 🤖 Building AI agents and multi-agent systems.
-- 🔌 Exploring MCP servers and AI tool integrations.
-- 📚 Developing RAG and knowledge retrieval applications.
-- ⚙️ Building AI-powered automation workflows.
-- 💻 Developing backend and full-stack applications.
-- 🏥 Exploring practical AI applications in healthcare and other domains.
-- 📖 Learning continuously through projects, documentation and experimentation.
+- 🤖 **Agentic AI Engineering** — AI agents, multi-agent systems, agent orchestration, tool calling and autonomous workflows.
+- 🔌 **MCP Engineering** — MCP servers, MCP clients, tool integrations, context sharing and standardized AI-to-tool connectivity.
+- 🧠 **Generative AI & LLM Engineering** — LLM integration, prompt engineering, structured outputs, model interaction and evaluation.
+- 📚 **RAG Engineering** — Retrieval-Augmented Generation, embeddings, vector search, hybrid retrieval and agentic RAG.
+- ⚙️ **AI Automation** — AI-powered workflow automation using n8n, Zapier, APIs and webhooks.
+- 💻 **Software Engineering** — Backend development, full-stack development, API design, databases and system architecture.
+- 🏥 **Applied AI Development** — Developing AI solutions for practical domains, including healthcare and clinical information systems.
 
 ---
 
-## 🧠 Core Engineering Domains
+## 🛠️ Technology Stack
 
-\<div align="center">
+### 🤖 Agentic AI & LLM Engineering
 
-| 🤖 Agentic AI       | 🔌 MCP Engineering | 📚 RAG Engineering |
-| ------------------- | ------------------ | ------------------ |
-| AI Agents           | MCP Servers        | Vector Search      |
-| LangChain           | MCP Clients        | Embeddings         |
-| LangGraph           | MCP Tools          | Hybrid Retrieval   |
-| Multi-Agent Systems | MCP Integrations   | Agentic RAG        |
+- LangChain
+- LangGraph
+- LangChain Core
+- OpenAI API
+- Hugging Face
+- Agentic RAG
+- Multi-Agent Systems
+- Tool Calling
+- Prompt Engineering
+- Structured Outputs
+- Agent Evaluation
 
-| ⚙️ AI Automation    | 💻 Software Engineering | 🗄️ Database Engineering |
-| ------------------- | ----------------------- | ------------------------ |
-| n8n                 | FastAPI                 | PostgreSQL               |
-| Zapier              | Next.js                 | pgvector                 |
-| Webhooks            | REST APIs               | SQL                      |
-| Workflow Automation | Python                  | Vector Databases         |
+### 🔌 Model Context Protocol (MCP)
 
-\</div>
-
----
-
-## 🛠️ Tech Stack
-
-### 🤖 AI & Agentic AI
-
-\<p align="left">
-
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/>
-
-\</p>
-
-### 🔌 MCP & AI Integrations
-
-\<p align="left">
-
-\<img src="[https://img.shields.io/badge/Model_Context_Protocol-MCP-blue?style=for-the-badge](https://img.shields.io/badge/Model_Context_Protocol-MCP-blue?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/MCP_Server_Development-Engineering-6C63FF?style=for-the-badge](https://img.shields.io/badge/MCP_Server_Development-Engineering-6C63FF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Tool_Integration-AI-orange?style=for-the-badge](https://img.shields.io/badge/Tool_Integration-AI-orange?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/API_Integration-REST-green?style=for-the-badge](https://img.shields.io/badge/API_Integration-REST-green?style=for-the-badge)"/>
-
-\</p>
-
-### 💻 Web & Backend Development
-
-\<p align="left">
-
-\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/REST_API-Development-blue?style=for-the-badge](https://img.shields.io/badge/REST_API-Development-blue?style=for-the-badge)"/>
-
-\</p>
-
-### 🗄️ Databases
-
-\<p align="left">
-
-\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/pgvector-Vector_Database-3B82F6?style=for-the-badge](https://img.shields.io/badge/pgvector-Vector_Database-3B82F6?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge](https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge)"/>
-
-\</p>
+- Model Context Protocol (MCP)
+- MCP Server Development
+- MCP Client Integration
+- MCP Tools
+- MCP Resources
+- MCP Prompts
+- MCP Protocol Concepts
+- Agent-to-Tool Integration
+- External API Integration
+- MCP Security & Access Control
 
 ### ⚙️ AI Automation
 
-\<p align="left">
+- n8n
+- Zapier
+- Webhooks
+- REST API Integrations
+- AI Workflow Automation
+- Event-driven Automation
 
-\<img src="[https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Zapier-Automation-FF4A00?style=for-the-badge&logo=zapier&logoColor=white](https://img.shields.io/badge/Zapier-Automation-FF4A00?style=for-the-badge\&logo=zapier\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Webhooks-Integration-green?style=for-the-badge](https://img.shields.io/badge/Webhooks-Integration-green?style=for-the-badge)"/>
+### 💻 Backend & Web Development
 
-\</p>
+- Python
+- FastAPI
+- Next.js
+- TypeScript / JavaScript
+- REST APIs
+- Backend Architecture
 
-### 🧰 Developer Tools
+### 🗄️ Database & Data Engineering
 
-\<p align="left">
+- PostgreSQL
+- SQL
+- pgvector
+- Vector Databases
+- Embeddings
+- Semantic Search
+- Database Design
 
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Cursor-AI_IDE-black?style=for-the-badge](https://img.shields.io/badge/Cursor-AI_IDE-black?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+### 🧰 Development Tools
 
-\</p>
-
----
-
-# 📚 My Agentic AI Engineering Roadmap
-
-```mermaid
-flowchart TD
-    A[Software Engineering Foundations] --> B[Python & Git]
-    B --> C[Backend Engineering & FastAPI]
-    C --> D[Databases & PostgreSQL]
-
-    D --> E[LLM Engineering]
-    E --> F[LangChain]
-    F --> G[LangGraph & Agents]
-
-    G --> H[MCP Engineering]
-    G --> I[RAG & Vector Databases]
-
-    H --> J[Multi-Agent Systems]
-    I --> J
-
-    J --> K[AI Automation]
-    K --> L[Production AI Applications]
-```
-
-## 📖 Learning Resources
-
-| Resource                   | Learning Focus                     | Link                                                 |
-| -------------------------- | ---------------------------------- | ---------------------------------------------------- |
-| LangChain Documentation    | LLMs, agents, RAG and integrations | [Docs](https://docs.langchain.com/)                  |
-| LangChain Academy          | Practical agent engineering        | [Academy](https://academy.langchain.com/)            |
-| Hugging Face Agents Course | Agent concepts and implementation  | [Course](https://huggingface.co/learn/agents-course) |
-| Kaggle                     | AI and data science learning       | [Kaggle](https://www.kaggle.com/learn)               |
-| MCP Documentation          | MCP protocol and integrations      | [MCP](https://modelcontextprotocol.io/)              |
-| GitHub                     | Open-source engineering            | [GitHub](https://github.com/)                        |
-| n8n                        | AI workflow automation             | [n8n](https://n8n.io/)                               |
-| PostgreSQL                 | Database engineering               | [PostgreSQL](https://www.postgresql.org/)            |
+- Jupyter Notebook
+- JupyterLab
+- Git
+- GitHub
+- Cursor AI
+- VS Code
+- Linux
+- Docker
 
 ---
 
-# 🔌 MCP Engineering
+# 📚 Agentic AI Engineering Roadmap
 
-My focus is on learning how to build standardized integrations between AI agents, applications, tools, APIs and external data sources.
+My roadmap focuses on mastering the engineering foundations required to develop reliable, intelligent, tool-using AI systems.
 
-### MCP Skills
+## 1. Agentic AI & LLM Engineering
 
-- [ ] Understand MCP architecture.
-- [ ] Learn MCP clients and servers.
-- [ ] Understand MCP tools.
-- [ ] Understand MCP resources.
-- [ ] Understand MCP prompts.
-- [ ] Develop MCP servers using Python.
-- [ ] Integrate MCP servers into AI applications.
-- [ ] Connect agents to external MCP tools.
-- [ ] Build reusable MCP integrations.
-- [ ] Implement security and access control.
-- [ ] Test and debug MCP servers.
-- [ ] Explore local and remote MCP deployments.
+**Learning focus:**
 
-### MCP Projects
+- LLM fundamentals
+- Prompt engineering
+- Structured outputs
+- Function and tool calling
+- Agent architecture
+- Agent reasoning workflows
+- Agent state management
+- Memory and context management
+- Multi-agent systems
+- Agent orchestration
+- Agent evaluation
+- Agent testing
+- Agentic RAG
 
-- Custom Python MCP Servers
-- API Integration MCP Servers
-- Database MCP Tools
-- Agent-Connected MCP Applications
-- Reusable MCP Integration Libraries
+**Learning resources:**
+
+- [LangChain Documentation](https://docs.langchain.com/)
+- [LangChain Academy](https://academy.langchain.com/)
+- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course)
+- [Kaggle](https://www.kaggle.com/learn)
+- AI engineering YouTube tutorials
+
+---
+
+## 2. Model Context Protocol (MCP) Engineering
+
+Learning how to build standardized interfaces between AI applications, agents, tools, services and data sources.
+
+**Learning focus:**
+
+- MCP architecture
+- MCP protocol fundamentals
+- MCP clients
+- MCP servers
+- MCP tools
+- MCP resources
+- MCP prompts
+- Server development
+- Client integration
+- External API integration
+- Agent integration with MCP
+- MCP authentication and authorization
+- MCP security
+- Local and remote MCP server concepts
+- MCP testing and debugging
+
+**Learning resources:**
+
+- [Official MCP Documentation](https://modelcontextprotocol.io/)
+- [MCP GitHub Repository](https://github.com/modelcontextprotocol)
+- MCP SDK documentation
+- Practical MCP server development projects
+
+**Hands-on goals:**
+
+- Build custom MCP servers using Python.
+- Build MCP servers that expose carefully scoped API capabilities.
+- Connect AI applications to MCP servers.
+- Integrate MCP tools into agent workflows.
+- Develop reusable MCP integrations.
+- Test MCP servers independently.
+- Implement safe authentication, validation and access control.
+
+---
+
+## 3. RAG & Knowledge Engineering
+
+**Learning focus:**
+
+- Document ingestion
+- Text preprocessing
+- Chunking strategies
+- Embeddings
+- Vector databases
+- Semantic search
+- Metadata filtering
+- Hybrid search
+- Reranking
+- Retrieval evaluation
+- Agentic RAG
+- Context management
+
+**Technology focus:**
+
+- LangChain
+- LangGraph
+- PostgreSQL
+- pgvector
+- FastAPI
+
+---
+
+## 4. AI Automation Engineering
+
+**Learning focus:**
+
+- n8n
+- Zapier
+- Workflow automation
+- Webhooks
+- API integrations
+- Event-driven workflows
+- AI-powered automation
+- Agent-powered automation
+- Business process automation
+
+**Hands-on goals:**
+
+- Develop automated AI workflows.
+- Integrate APIs with automation platforms.
+- Build AI-powered business workflows.
+- Connect agents to automation systems.
+- Develop workflows that combine AI agents and external services.
+
+---
+
+## 5. Software Engineering & Application Development
+
+**Backend development:**
+
+- Python
+- FastAPI
+- REST API design
+- API documentation
+- Authentication and authorization
+- Software testing
+- Error handling
+- Logging
+- Application architecture
+
+**Frontend development:**
+
+- Next.js
+- TypeScript
+- JavaScript
+- UI integration
+- API integration
+
+**Engineering practices:**
+
+- Clean code
+- Modular architecture
+- Git workflows
+- Testing
+- Debugging
+- Documentation
+- CI/CD fundamentals
+
+---
+
+## 6. Database Engineering
+
+**Learning focus:**
+
+- PostgreSQL
+- SQL
+- Database design
+- Data modeling
+- Indexing
+- Query optimization
+- Database migrations
+- pgvector
+- Vector search
+- Embedding storage
+- Data retrieval
+
+---
+
+## 7. Developer Tools & Environment
+
+- Jupyter Notebook
+- JupyterLab
+- Git
+- GitHub
+- Cursor AI
+- VS Code
+- Linux
+- Docker
+- Environment management
+- CI/CD fundamentals
+
+---
+
+# 🧪 Hands-on Practice
+
+Learning through practical implementation, experimentation and documentation.
+
+- [LangChain Practice](https://github.com/) — Experimenting with LangChain concepts, integrations and agent workflows.
+- MCP server development labs
+- MCP integration experiments
+- Agent tool-calling experiments
+- Agentic RAG implementation
+- API integration exercises
+- Multi-agent experiments
+- AI automation workflows
+- Backend development practice
 
 ---
 
 # 🚧 Featured Projects
 
-## 🤖 Multi-Agent AI Platform
+## 🤖 1. Multi-Agent AI Platform
 
-> An AI platform integrating conversational AI, agentic RAG, specialized agents, MCP tools and generative AI capabilities.
+An AI-powered platform designed to combine multiple intelligent agents, knowledge retrieval systems, tools and generative AI capabilities.
 
-**Planned capabilities:**
+### Planned features
 
-- 💬 AI Chat
-- 📚 Agentic RAG
-- 🤖 Multi-Agent Orchestration
-- 🔌 MCP Integrations
-- 🧠 Agent Memory
-- 🔍 Intelligent Retrieval
-- 🖼️ Image Generation Integration
-- 🎬 Video Generation Integration
-- 🎙️ Audio Generation Integration
-- 🔗 External API Integrations
+- Conversational AI
+- Agentic RAG
+- Multi-agent orchestration
+- Document intelligence
+- Intelligent information retrieval
+- MCP server integrations
+- MCP-based tool access
+- External API integrations
+- Image generation integration
+- Audio generation integration
+- Video generation integration
+- Agent memory
+- Tool execution workflows
 
-**Stack:**
+### Technology stack
 
 `Python` `LangChain` `LangGraph` `FastAPI` `Next.js` `PostgreSQL` `pgvector` `MCP`
 
 ---
 
-## 🔌 MCP Server Collection
+## 🔌 2. MCP Server Collection
 
-> A collection of reusable MCP servers connecting AI applications to external tools, services and data sources.
+A collection of custom Model Context Protocol servers designed to expose useful tools and services to AI applications in a standardized and controlled manner.
 
-**Planned capabilities:**
+### Planned features
 
-- Custom MCP Servers
-- Python-based MCP development
-- API integrations
-- Database tools
-- AI agent integrations
-- Reusable server components
-- Documentation and testing
-- Security-focused implementation
+- Custom Python MCP servers
+- API integration servers
+- Database interaction tools
+- Reusable tool interfaces
+- MCP client integration
+- Server testing
+- Documentation
+- Secure access controls
 
-**Stack:**
+### Technology stack
 
-`Python` `MCP SDK` `REST APIs` `PostgreSQL`
+`Python` `MCP SDK` `FastAPI` `REST APIs` `PostgreSQL`
 
 ---
 
-## 🏥 Clinical AI Agent
+## 🏥 3. Clinical AI Agent
 
-> An AI-powered clinical information assistant designed to summarize longitudinal clinical documentation and organize relevant patient information for clinical review.
+An AI-powered clinical information assistant designed to analyze and summarize longitudinal clinical documentation to support clinical information review.
 
-**Planned capabilities:**
+### Planned features
 
 - Clinical note summarization
-- Longitudinal summaries
-- Historical information synthesis
-- Structured information extraction
-- Relevant context identification
+- Longitudinal patient history summarization
+- Summarization across days, weeks, months and years
+- Clinical information extraction
+- Relevant clinical context identification
 - Important information flags
+- Structured summaries
 - API integration
-- Privacy-conscious architecture
+- Agentic workflow architecture
+- Privacy-conscious system design
 
-**Stack:**
+### Technology stack
 
 `Python` `LangChain` `LangGraph` `FastAPI` `Pydantic` `PostgreSQL`
 
----
-
-# 🧪 Hands-on Labs
-
-- [LangChain Practice](https://github.com/) — Learning and experimenting with LangChain.
-- MCP server development.
-- LangGraph agent workflows.
-- Agentic RAG experiments.
-- API integration labs.
-- Multi-agent development.
-- AI automation workflows.
-- Database and vector search experiments.
+> Designed as a clinical information support system, not a replacement for professional clinical judgment.
 
 ---
 
-# 📈 Roadmap Progress
+# 📈 Engineering Development Tracker
 
 ### Software Engineering
 
-- [ ] Python
-- [ ] Git & GitHub
-- [ ] Linux
+- [ ] Python fundamentals and advanced Python
+- [ ] Git and GitHub
+- [ ] Linux fundamentals
+- [ ] Backend engineering
 - [ ] FastAPI
 - [ ] Next.js
 - [ ] TypeScript
-- [ ] REST API Development
+- [ ] REST API architecture
+- [ ] Software testing
 - [ ] Docker
-- [ ] Testing
-- [ ] CI/CD
+- [ ] CI/CD fundamentals
 
-### Agentic AI
+### AI & Agentic Engineering
 
-- [ ] LLM Fundamentals
-- [ ] Prompt Engineering
-- [ ] Structured Outputs
-- [ ] Tool Calling
+- [ ] LLM fundamentals
+- [ ] Prompt engineering
+- [ ] Structured outputs
+- [ ] Tool calling
 - [ ] LangChain
 - [ ] LangGraph
-- [ ] Agent Memory
-- [ ] Multi-Agent Systems
-- [ ] Agent Evaluation
+- [ ] Agent architecture
+- [ ] Multi-agent systems
+- [ ] Agent memory
+- [ ] Agent evaluation
 - [ ] Agentic RAG
+- [ ] Complete Hugging Face Agents Course
+- [ ] Complete LangChain Academy learning paths
+- [ ] Explore Kaggle AI learning programs
 
-### MCP
+### MCP Engineering
 
-- [ ] MCP Fundamentals
-- [ ] MCP Client
-- [ ] MCP Server
-- [ ] MCP Tools
-- [ ] MCP Resources
-- [ ] MCP Prompts
-- [ ] Python MCP Development
-- [ ] MCP Integrations
-- [ ] MCP Security
-- [ ] MCP Testing
+- [ ] Understand MCP architecture
+- [ ] Understand MCP clients and servers
+- [ ] Learn MCP tools
+- [ ] Learn MCP resources
+- [ ] Learn MCP prompts
+- [ ] Develop MCP servers using Python
+- [ ] Integrate MCP with AI agents
+- [ ] Connect agents to MCP tools
+- [ ] Build reusable MCP integrations
+- [ ] Test and debug MCP servers
+- [ ] Learn MCP security principles
 
 ### RAG & Database Engineering
 
-- [ ] PostgreSQL
-- [ ] SQL
-- [ ] pgvector
+- [ ] Document ingestion
+- [ ] Chunking
 - [ ] Embeddings
-- [ ] Semantic Search
-- [ ] Hybrid Search
+- [ ] Vector databases
+- [ ] PostgreSQL
+- [ ] pgvector
+- [ ] Semantic search
+- [ ] Hybrid search
 - [ ] Reranking
-- [ ] Retrieval Evaluation
+- [ ] Retrieval evaluation
 
 ### AI Automation
 
-- [ ] n8n
-- [ ] Zapier
+- [ ] n8n fundamentals
+- [ ] Zapier fundamentals
 - [ ] Webhooks
-- [ ] API Integration
-- [ ] AI Automation
-- [ ] Agent Automation
+- [ ] API integrations
+- [ ] AI-powered workflows
+- [ ] Agent-powered automation
+- [ ] Workflow monitoring
+
+### Project Development
+
+- [ ] Build a RAG application
+- [ ] Build a tool-using AI agent
+- [ ] Build a multi-agent application
+- [ ] Develop custom MCP servers
+- [ ] Integrate MCP into an agent application
+- [ ] Build AI automation workflows
+- [ ] Develop a Multi-Agent AI Platform
+- [ ] Develop a Clinical AI Agent
+- [ ] Document projects professionally
+- [ ] Publish practical engineering work on GitHub
 
 ---
 
-# 📊 GitHub Statistics
+# 🎯 My Goal
 
-\<!-- Replace YOUR_USERNAME with your actual GitHub username -->
+To become a professional **Agentic AI Engineer** capable of designing, developing, integrating, testing and deploying intelligent applications, AI agents, MCP-based integrations, RAG systems and automation solutions that solve real-world problems.
 
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+I am continuously learning, experimenting, building and documenting my journey in AI engineering and software development.
 
 ---
 
-# 🔥 Contribution Streak
-
-\<div align="center">
-
-\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-# 🐍 Contribution Graph
-
-\<!-- Requires a separately configured GitHub contribution animation workflow -->
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake Animation"/>
-
-\</div>
-
----
-
-# 🎯 Engineering Vision
-
-My goal is to become a professional **Agentic AI Engineer** capable of designing, developing, integrating, testing and deploying intelligent AI systems.
-
-I am focused on building practical AI solutions using agent orchestration, MCP integrations, RAG, AI automation, backend engineering and scalable software architecture.
-
-> **Build. Learn. Experiment. Engineer.**
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:2563EB,100:0F172A\&height=120\&section=footer)"/>
-
-\</div>
+⭐ **Building | Learning | Experimenting | Engineering**
